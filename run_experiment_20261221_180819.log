@@ -1,0 +1,25 @@
+18:08:19 | INFO | Log file: C:\5thsemester\ML Lab Project\ml_credit_card_fraud\logs\run_experiment_20261221_180819.log
+18:08:19 | INFO | Dataset shape: 284807 rows x 31 columns
+18:08:19 | INFO | Missing values: 0
+18:08:19 | INFO | Fraud: 492 (0.173%) | Genuine: 284315
+18:08:20 | INFO | Duplicate rows: 1081
+18:08:20 | INFO | OK: the data matches the numbers stated in the paper.
+18:08:21 | INFO | Split (seed=42): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+18:08:21 | INFO | Training NB ...
+18:08:22 | INFO | NB        acc=0.974 recall=0.878 F1=0.103 AUC=0.964 AUPRC=0.086  (fit 0.2s, predict 0.1s)
+18:08:22 | INFO | Training LR ...
+18:08:24 | INFO | LR        acc=0.974 recall=0.918 F1=0.109 AUC=0.970 AUPRC=0.725  (fit 1.7s, predict 0.0s)
+18:08:24 | INFO | Training KNN ...
+18:09:33 | INFO | KNN       acc=0.998 recall=0.878 F1=0.608 AUC=0.954 AUPRC=0.633  (fit 0.1s, predict 68.7s)
+18:09:33 | INFO | Training DT ...
+18:10:00 | INFO | DT        acc=0.997 recall=0.776 F1=0.474 AUC=0.886 AUPRC=0.265  (fit 26.9s, predict 0.0s)
+18:10:00 | INFO | Training RF ...
+18:11:21 | INFO | RF        acc=0.999 recall=0.837 F1=0.841 AUC=0.973 AUPRC=0.875  (fit 80.0s, predict 0.4s)
+18:11:21 | INFO | Training XGBoost ...
+18:11:25 | INFO | XGBoost   acc=0.999 recall=0.857 F1=0.760 AUC=0.975 AUPRC=0.866  (fit 3.5s, predict 0.1s)
+18:11:25 | INFO | Training AdaBoost ...
+18:12:57 | INFO | AdaBoost  acc=0.964 recall=0.908 F1=0.080 AUC=0.973 AUPRC=0.798  (fit 90.2s, predict 0.6s)
+18:12:57 | INFO | Saved C:\5thsemester\ML Lab Project\ml_credit_card_fraud\results\metrics_seed42.csv
+18:12:57 | INFO | Saved comparison_table.csv / .md
+18:12:57 | INFO | Figures saved in C:\5thsemester\ML Lab Project\ml_credit_card_fraud\results\figures
+18:12:57 | INFO | Done.

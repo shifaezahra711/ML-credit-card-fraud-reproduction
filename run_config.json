@@ -1,0 +1,60 @@
+{
+  "created": "2026-12-21T18:12:57",
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2"
+  },
+  "test_size": 0.2,
+  "stratify": true,
+  "default_seed": 42,
+  "scale_columns": [
+    "Time",
+    "Amount"
+  ],
+  "smote_params": {
+    "k_neighbors": 5,
+    "sampling_strategy": "auto"
+  },
+  "bootstrap_resamples": 1000,
+  "models": [
+    "NB",
+    "LR",
+    "KNN",
+    "DT",
+    "RF",
+    "XGBoost",
+    "AdaBoost"
+  ],
+  "seed_used": 42,
+  "quick_mode": false,
+  "data_summary": {
+    "rows": 284807,
+    "columns": 31,
+    "missing": 0,
+    "frauds": 492
+  },
+  "split_info": {
+    "seed": 42,
+    "train_rows_before_smote": 227845,
+    "train_frauds_before_smote": 394,
+    "train_rows_after_smote": 454902,
+    "train_frauds_after_smote": 227451,
+    "test_rows": 56962,
+    "test_frauds": 98
+  },
+  "models_run": [
+    "NB",
+    "LR",
+    "KNN",
+    "DT",
+    "RF",
+    "XGBoost",
+    "AdaBoost"
+  ]
+}

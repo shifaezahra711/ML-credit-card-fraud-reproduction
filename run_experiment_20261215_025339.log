@@ -1,0 +1,25 @@
+02:53:39 | INFO | Log file: C:\5thsemester\ML Lab Project\ml_credit_card_fraud\logs\run_experiment_20261215_025339.log
+02:53:40 | INFO | QUICK MODE: using a stratified 25% subset (71201 rows). Results are NOT final.
+02:53:40 | INFO | Dataset shape: 71201 rows x 31 columns
+02:53:40 | INFO | Missing values: 0
+02:53:40 | INFO | Fraud: 123 (0.173%) | Genuine: 71078
+02:53:40 | INFO | Duplicate rows: 79
+02:53:40 | INFO | Split (seed=42): train 56960 rows (98 fraud) -> after SMOTE 113724 rows (56862 fraud) | test 14241 rows (25 fraud, untouched)
+02:53:40 | INFO | Training NB ...
+02:53:40 | INFO | NB        acc=0.976 recall=0.800 F1=0.105 AUC=0.964 AUPRC=0.084  (fit 0.1s, predict 0.0s)
+02:53:40 | INFO | Training LR ...
+02:53:41 | INFO | LR        acc=0.979 recall=0.880 F1=0.129 AUC=0.960 AUPRC=0.724  (fit 0.8s, predict 0.0s)
+02:53:41 | INFO | Training KNN ...
+02:53:45 | INFO | KNN       acc=0.998 recall=0.840 F1=0.627 AUC=0.940 AUPRC=0.649  (fit 0.0s, predict 3.1s)
+02:53:45 | INFO | Training DT ...
+02:53:49 | INFO | DT        acc=0.998 recall=0.800 F1=0.588 AUC=0.899 AUPRC=0.372  (fit 4.0s, predict 0.0s)
+02:53:49 | INFO | Training RF ...
+02:53:57 | INFO | RF        acc=1.000 recall=0.760 F1=0.844 AUC=0.953 AUPRC=0.837  (fit 8.5s, predict 0.1s)
+02:53:57 | INFO | Training XGBoost ...
+02:53:58 | INFO | XGBoost   acc=0.999 recall=0.840 F1=0.840 AUC=0.945 AUPRC=0.843  (fit 0.9s, predict 0.0s)
+02:53:58 | INFO | Training AdaBoost ...
+02:54:16 | INFO | AdaBoost  acc=0.988 recall=0.840 F1=0.201 AUC=0.946 AUPRC=0.695  (fit 17.6s, predict 0.1s)
+02:54:16 | INFO | Saved C:\5thsemester\ML Lab Project\ml_credit_card_fraud\results\metrics_seed42.csv
+02:54:16 | INFO | Saved comparison_table.csv / .md
+02:54:17 | INFO | Figures saved in C:\5thsemester\ML Lab Project\ml_credit_card_fraud\results\figures
+02:54:17 | INFO | Done.

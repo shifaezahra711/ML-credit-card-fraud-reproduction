@@ -1,0 +1,12 @@
+03:02:15 | INFO | Log file: C:\5thsemester\ML Lab Project\ml_credit_card_fraud\logs\run_experiment_20261215_030215.log
+03:02:15 | INFO | Dataset shape: 284807 rows x 31 columns
+03:02:15 | INFO | Missing values: 0
+03:02:15 | INFO | Fraud: 492 (0.173%) | Genuine: 284315
+03:02:16 | INFO | Duplicate rows: 1081
+03:02:16 | INFO | OK: the data matches the numbers stated in the paper.
+03:02:17 | INFO | Split (seed=42): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+03:02:17 | INFO | Training NB ...
+03:02:17 | INFO | NB        acc=0.974 recall=0.878 F1=0.103 AUC=0.964 AUPRC=0.086  (fit 0.2s, predict 0.1s)
+03:02:17 | INFO | Training LR ...
+03:02:20 | INFO | LR        acc=0.974 recall=0.918 F1=0.109 AUC=0.970 AUPRC=0.725  (fit 1.8s, predict 0.0s)
+03:02:20 | INFO | Training KNN ...

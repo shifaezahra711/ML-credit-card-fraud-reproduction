@@ -1,0 +1,54 @@
+18:13:40 | INFO | Log file: C:\5thsemester\ML Lab Project\ml_credit_card_fraud\logs\run_repeated_20261221_181340.log
+18:13:40 | INFO | Dataset shape: 284807 rows x 31 columns
+18:13:40 | INFO | Missing values: 0
+18:13:40 | INFO | Fraud: 492 (0.173%) | Genuine: 284315
+18:13:41 | INFO | Duplicate rows: 1081
+18:13:41 | INFO | OK: the data matches the numbers stated in the paper.
+18:13:41 | INFO | Seeds: [42, 43, 44, 45, 46] | models: ['NB', 'LR', 'KNN', 'DT', 'RF', 'XGBoost', 'AdaBoost']
+18:13:41 | INFO | ===== Run 1 of 5 (seed 42) =====
+18:13:42 | INFO | Split (seed=42): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+18:13:42 | INFO | seed 42 | NB        acc=0.974 recall=0.878 F1=0.103 AUC=0.964 AUPRC=0.086 (0s)
+18:13:44 | INFO | seed 42 | LR        acc=0.974 recall=0.918 F1=0.109 AUC=0.970 AUPRC=0.725 (2s)
+18:14:47 | INFO | seed 42 | KNN       acc=0.998 recall=0.878 F1=0.608 AUC=0.954 AUPRC=0.633 (62s)
+18:15:13 | INFO | seed 42 | DT        acc=0.997 recall=0.776 F1=0.474 AUC=0.886 AUPRC=0.265 (26s)
+18:16:38 | INFO | seed 42 | RF        acc=0.999 recall=0.837 F1=0.841 AUC=0.973 AUPRC=0.875 (85s)
+18:16:43 | INFO | seed 42 | XGBoost   acc=0.999 recall=0.857 F1=0.760 AUC=0.975 AUPRC=0.866 (5s)
+18:19:50 | INFO | seed 42 | AdaBoost  acc=0.964 recall=0.908 F1=0.080 AUC=0.973 AUPRC=0.798 (187s)
+18:19:50 | INFO | ===== Run 2 of 5 (seed 43) =====
+18:19:51 | INFO | Split (seed=43): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+18:19:52 | INFO | seed 43 | NB        acc=0.976 recall=0.898 F1=0.114 AUC=0.979 AUPRC=0.101 (1s)
+18:19:57 | INFO | seed 43 | LR        acc=0.973 recall=0.969 F1=0.110 AUC=0.987 AUPRC=0.733 (4s)
+18:21:41 | INFO | seed 43 | KNN       acc=0.998 recall=0.888 F1=0.664 AUC=0.954 AUPRC=0.677 (105s)
+18:22:41 | INFO | seed 43 | DT        acc=0.997 recall=0.806 F1=0.503 AUC=0.902 AUPRC=0.295 (60s)
+18:24:23 | INFO | seed 43 | RF        acc=1.000 recall=0.857 F1=0.880 AUC=0.981 AUPRC=0.896 (102s)
+18:24:28 | INFO | seed 43 | XGBoost   acc=0.999 recall=0.898 F1=0.826 AUC=0.983 AUPRC=0.896 (4s)
+18:27:25 | INFO | seed 43 | AdaBoost  acc=0.968 recall=0.949 F1=0.092 AUC=0.985 AUPRC=0.830 (177s)
+18:27:25 | INFO | ===== Run 3 of 5 (seed 44) =====
+18:27:25 | INFO | Split (seed=44): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+18:27:26 | INFO | seed 44 | NB        acc=0.976 recall=0.857 F1=0.108 AUC=0.956 AUPRC=0.084 (1s)
+18:27:28 | INFO | seed 44 | LR        acc=0.977 recall=0.888 F1=0.118 AUC=0.968 AUPRC=0.763 (2s)
+18:29:10 | INFO | seed 44 | KNN       acc=0.998 recall=0.847 F1=0.629 AUC=0.928 AUPRC=0.664 (102s)
+18:30:04 | INFO | seed 44 | DT        acc=0.998 recall=0.806 F1=0.560 AUC=0.902 AUPRC=0.346 (53s)
+18:31:46 | INFO | seed 44 | RF        acc=1.000 recall=0.827 F1=0.862 AUC=0.974 AUPRC=0.856 (102s)
+18:31:50 | INFO | seed 44 | XGBoost   acc=0.999 recall=0.847 F1=0.810 AUC=0.982 AUPRC=0.860 (5s)
+18:34:47 | INFO | seed 44 | AdaBoost  acc=0.971 recall=0.908 F1=0.097 AUC=0.975 AUPRC=0.766 (177s)
+18:34:47 | INFO | ===== Run 4 of 5 (seed 45) =====
+18:34:48 | INFO | Split (seed=45): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+18:34:49 | INFO | seed 45 | NB        acc=0.974 recall=0.816 F1=0.098 AUC=0.949 AUPRC=0.076 (1s)
+18:34:51 | INFO | seed 45 | LR        acc=0.976 recall=0.918 F1=0.117 AUC=0.987 AUPRC=0.680 (3s)
+18:36:32 | INFO | seed 45 | KNN       acc=0.998 recall=0.816 F1=0.606 AUC=0.923 AUPRC=0.615 (100s)
+18:37:27 | INFO | seed 45 | DT        acc=0.998 recall=0.724 F1=0.509 AUC=0.861 AUPRC=0.285 (55s)
+18:39:14 | INFO | seed 45 | RF        acc=0.999 recall=0.765 F1=0.806 AUC=0.975 AUPRC=0.808 (107s)
+18:39:20 | INFO | seed 45 | XGBoost   acc=0.999 recall=0.816 F1=0.777 AUC=0.980 AUPRC=0.836 (5s)
+18:42:21 | INFO | seed 45 | AdaBoost  acc=0.971 recall=0.878 F1=0.093 AUC=0.974 AUPRC=0.735 (181s)
+18:42:21 | INFO | ===== Run 5 of 5 (seed 46) =====
+18:42:22 | INFO | Split (seed=46): train 227845 rows (394 fraud) -> after SMOTE 454902 rows (227451 fraud) | test 56962 rows (98 fraud, untouched)
+18:42:22 | INFO | seed 46 | NB        acc=0.975 recall=0.806 F1=0.099 AUC=0.959 AUPRC=0.070 (1s)
+18:42:25 | INFO | seed 46 | LR        acc=0.979 recall=0.898 F1=0.129 AUC=0.989 AUPRC=0.631 (3s)
+18:44:07 | INFO | seed 46 | KNN       acc=0.998 recall=0.816 F1=0.590 AUC=0.913 AUPRC=0.592 (103s)
+18:45:01 | INFO | seed 46 | DT        acc=0.998 recall=0.704 F1=0.493 AUC=0.851 AUPRC=0.267 (54s)
+18:46:49 | INFO | seed 46 | RF        acc=0.999 recall=0.735 F1=0.823 AUC=0.979 AUPRC=0.801 (108s)
+18:46:54 | INFO | seed 46 | XGBoost   acc=0.999 recall=0.765 F1=0.765 AUC=0.979 AUPRC=0.795 (5s)
+18:49:54 | INFO | seed 46 | AdaBoost  acc=0.975 recall=0.878 F1=0.109 AUC=0.982 AUPRC=0.660 (181s)
+18:49:54 | INFO | Saved repeated_runs_all.csv, repeated_runs_summary.csv and .md
+18:49:56 | INFO | Done.
